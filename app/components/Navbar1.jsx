@@ -189,11 +189,15 @@ export function Navbar1() {
               title="Deutsch"
               variant="secondary"
               size="sm"
-              className="w-full"
+              className="w-full border-2 border-primary text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300"
             >
               Deutsch
             </Button>
-            <Button title="Buchen" size="sm" className="w-full">
+            <Button
+              title="Buchen"
+              size="sm"
+              className="w-full bg-primary hover:bg-primary-dark text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300"
+            >
               Buchen
             </Button>
           </div>

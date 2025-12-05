@@ -1,6 +1,7 @@
 "use client";
 
 import { Button, Input } from "@relume_io/relume-ui";
+import { motion } from "framer-motion";
 import React, { useState } from "react";
 import {
   BiLogoFacebookCircle,
@@ -28,8 +29,13 @@ const useForm = () => {
 
 export function Footer2() {
   const formState = useForm();
+  const fadeInUp = {
+    hidden: { opacity: 0, y: 60 },
+    visible: { opacity: 1, y: 0 }
+  };
+
   return (
-    <footer id="relume" className="px-[5%] py-12 md:py-18 lg:py-20">
+    <footer id="relume" className="px-[5%] py-12 md:py-18 lg:py-20 bg-white">
       <div className="container">
         <div className="grid grid-cols-1 items-start gap-x-[8vw] gap-y-12 pb-12 md:gap-y-16 md:pb-18 lg:grid-cols-[1fr_0.5fr] lg:gap-y-4 lg:pb-20">
           <div className="grid grid-cols-1 items-start gap-x-8 gap-y-10 sm:grid-cols-3 sm:gap-x-6 sm:gap-y-12 md:gap-x-8 lg:grid-cols-4">
@@ -151,7 +157,12 @@ export function Footer2() {
                   value={formState.email}
                   onChange={formState.handleSetEmail}
                 />
-                <Button title="Abonnieren" variant="secondary" size="sm">
+                <Button
+                  title="Abonnieren"
+                  variant="secondary"
+                  size="sm"
+                  className="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-lg font-semibold transition-all duration-300"
+                >
                   Abonnieren
                 </Button>
               </form>

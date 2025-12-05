@@ -1,27 +1,51 @@
 "use client";
 
 import { Button } from "@relume_io/relume-ui";
+import { motion } from "framer-motion";
 import React from "react";
 import { RxChevronRight } from "react-icons/rx";
 
 export function Layout376() {
+  const fadeInUp = {
+    hidden: { opacity: 0, y: 60 },
+    visible: { opacity: 1, y: 0 }
+  };
+
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28">
-      <div className="container">
-        <div className="rb-12 mb-12 md:mb-18 lg:mb-20">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
+      <div className="container mx-auto">
+        <motion.div
+          className="rb-12 mb-12 md:mb-18 lg:mb-20"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+          variants={fadeInUp}
+        >
           <div className="mx-auto max-w-lg text-center">
-            <p className="mb-3 font-semibold md:mb-4">Prozess</p>
+            <p className="mb-3 font-semibold md:mb-4 text-white/90">Prozess</p>
             <h2 className="mb-5 text-5xl font-bold md:mb-6 md:text-7xl lg:text-8xl">
               So funktioniert es
             </h2>
-            <p className="md:text-md">
+            <p className="md:text-md text-white/80">
               Fünf klare Schritte von der ersten Frage zur umgesetzten Strategie
             </p>
           </div>
-        </div>
-        <div className="grid grid-cols-1 gap-6 md:gap-8">
+        </motion.div>
+        <motion.div
+          className="grid grid-cols-1 gap-6 md:gap-8"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ staggerChildren: 0.2 }}
+        >
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-4">
-            <div className="flex flex-col items-stretch border border-border-primary sm:col-span-2 sm:row-span-2">
+            <motion.div
+              className="flex flex-col items-stretch border-2 border-white/20 bg-white/5 backdrop-blur-sm sm:col-span-2 sm:row-span-2 hover:border-white/40 transition-all duration-300"
+              variants={fadeInUp}
+              transition={{ duration: 0.5 }}
+              whileHover={{ scale: 1.02, y: -5 }}
+            >
               <div className="flex flex-1 flex-col justify-center p-6 md:p-8 lg:p-12">
                 <div>
                   <p className="mb-2 text-sm font-semibold">Schritt eins</p>
@@ -34,7 +58,11 @@ export function Layout376() {
                   </p>
                 </div>
                 <div className="mt-6 flex flex-wrap items-center gap-4 md:mt-8">
-                  <Button title="Buchen" variant="secondary">
+                  <Button
+                    title="Buchen"
+                    variant="secondary"
+                    className="bg-white text-primary hover:bg-white/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
+                  >
                     Buchen
                   </Button>
                   <Button
@@ -42,6 +70,7 @@ export function Layout376() {
                     variant="link"
                     size="link"
                     iconRight={<RxChevronRight />}
+                    className="text-white hover:translate-x-2 transition-all duration-300"
                   >
                     Mehr
                   </Button>
@@ -54,8 +83,13 @@ export function Layout376() {
                   className="w-full object-cover"
                 />
               </div>
-            </div>
-            <div className="flex flex-col border border-border-primary">
+            </motion.div>
+            <motion.div
+              className="flex flex-col border-2 border-white/20 bg-white/5 backdrop-blur-sm hover:border-white/40 transition-all duration-300"
+              variants={fadeInUp}
+              transition={{ duration: 0.5 }}
+              whileHover={{ scale: 1.02, y: -5 }}
+            >
               <div className="flex h-full flex-col justify-between p-6 md:p-8 lg:p-6">
                 <div>
                   <div className="mb-3 md:mb-4">
@@ -165,14 +199,15 @@ export function Layout376() {
                     variant="link"
                     size="link"
                     iconRight={<RxChevronRight />}
+                    className="text-white hover:translate-x-2 transition-all duration-300"
                   >
                     Mehr
                   </Button>
                 </div>
               </div>
-            </div>
+            </motion.div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

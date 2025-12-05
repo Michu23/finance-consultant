@@ -104,10 +104,17 @@ export function Header80() {
               strategischem Karrierecoaching.
             </p>
             <div className="relative z-20 mt-6 flex items-center justify-center gap-x-4 md:mt-8">
-              <Button title="Kostenloses Erstgespräch buchen">
+              <Button
+                title="Kostenloses Erstgespräch buchen"
+                className="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
+              >
                 Kostenloses Erstgespräch buchen
               </Button>
-              <Button title="Leitfaden herunterladen" variant="secondary">
+              <Button
+                title="Leitfaden herunterladen"
+                variant="secondary"
+                className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
+              >
                 Leitfaden herunterladen
               </Button>
             </div>

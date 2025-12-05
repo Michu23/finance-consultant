@@ -8,7 +8,13 @@ module.exports = {
     ],
     presets: [require("@relume_io/relume-tailwind")],
     theme: {
-        extend: {},
+        extend: {
+            colors: {
+                primary: '#052F2B',
+                'primary-dark': '#041f1c',
+                'primary-light': '#074540',
+            },
+        },
     },
     plugins: [],
 };
