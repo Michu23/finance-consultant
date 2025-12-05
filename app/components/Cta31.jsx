@@ -11,7 +11,7 @@ export function Cta31() {
   };
 
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-white">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
       <div className="container mx-auto flex flex-col items-center">
         <motion.div
           className="mb-12 max-w-lg text-center md:mb-18 lg:mb-20"
@@ -24,21 +24,21 @@ export function Cta31() {
           <h2 className="rb-5 mb-5 text-5xl font-bold md:mb-6 md:text-7xl lg:text-8xl">
             Bereit für Klarheit und Wachstum?
           </h2>
-          <p className="md:text-md">
+          <p className="md:text-md text-white/80">
             Buchen Sie ein kostenloses Erstgespräch und entdecken Sie, wie Sie
             finanzielle Stabilität und Karriereerfolg zusammen aufbauen
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4 md:mt-8">
             <Button
               title="Buchen"
-              className="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
+              className="bg-white text-primary hover:bg-white/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
             >
               Buchen
             </Button>
             <Button
               title="Leitfaden"
               variant="secondary"
-              className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
+              className="border-2 border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
             >
               Leitfaden
             </Button>

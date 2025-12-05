@@ -12,7 +12,7 @@ export function Layout22() {
   };
 
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-white">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 gap-y-12 md:grid-cols-2 md:items-center md:gap-x-12 lg:gap-x-20">
           <motion.div
@@ -32,7 +32,7 @@ export function Layout22() {
             <h2 className="rb-5 mb-5 text-5xl font-bold md:mb-6 md:text-7xl lg:text-8xl">
               Wer ich bin und wie ich arbeite
             </h2>
-            <p className="md:text-md text-white/80">
+            <p className="md:text-md">
               Ich bin unabhängiger Finanz- und Karriereberater mit dem Fokus auf
               Studierende, Berufseinsteiger, Akademiker und Internationals in
               Deutschland. Mein Ansatz ist transparent, bildungsorientiert und
@@ -44,7 +44,7 @@ export function Layout22() {
               <Button
                 title="Kostenloses Erstgespräch buchen"
                 variant="secondary"
-                className="bg-white text-primary hover:bg-white/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
+                className="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
               >
                 Kostenloses Erstgespräch buchen
               </Button>
@@ -53,7 +53,7 @@ export function Layout22() {
                 variant="link"
                 size="link"
                 iconRight={<RxChevronRight />}
-                className="text-white hover:translate-x-2 transition-all duration-300"
+                className="text-primary hover:translate-x-2 transition-all duration-300"
               >
                 Mehr über mich
               </Button>

@@ -35,7 +35,7 @@ export function Footer2() {
   };
 
   return (
-    <footer id="relume" className="px-[5%] py-12 md:py-18 lg:py-20 bg-white">
+    <footer id="relume" className="px-[5%] py-12 md:py-18 lg:py-20 bg-primary text-white">
       <div className="container">
         <div className="grid grid-cols-1 items-start gap-x-[8vw] gap-y-12 pb-12 md:gap-y-16 md:pb-18 lg:grid-cols-[1fr_0.5fr] lg:gap-y-4 lg:pb-20">
           <div className="grid grid-cols-1 items-start gap-x-8 gap-y-10 sm:grid-cols-3 sm:gap-x-6 sm:gap-y-12 md:gap-x-8 lg:grid-cols-4">
@@ -161,7 +161,7 @@ export function Footer2() {
                   title="Abonnieren"
                   variant="secondary"
                   size="sm"
-                  className="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-lg font-semibold transition-all duration-300"
+                  className="bg-white text-primary hover:bg-white/90 px-6 py-2 rounded-lg font-semibold transition-all duration-300"
                 >
                   Abonnieren
                 </Button>
@@ -173,7 +173,7 @@ export function Footer2() {
             </div>
           </div>
         </div>
-        <div className="h-px w-full bg-black" />
+        <div className="h-px w-full bg-white/20" />
         <div className="flex flex-col-reverse items-start pb-4 pt-6 text-sm md:justify-start md:pb-0 md:pt-8 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-col-reverse items-start md:flex-row md:gap-6 lg:items-center">
             <div className="grid grid-flow-row grid-cols-[max-content] justify-center gap-y-4 md:grid-flow-col md:justify-center md:gap-x-6 md:gap-y-0 lg:text-left">

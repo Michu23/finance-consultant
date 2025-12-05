@@ -12,7 +12,7 @@ export function Layout521() {
   };
 
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-white">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
       <div className="container mx-auto">
         <motion.div
           className="mb-12 md:mb-18 lg:mb-20"
@@ -23,11 +23,11 @@ export function Layout521() {
           variants={fadeInUp}
         >
           <div className="mx-auto max-w-lg text-center">
-            <p className="mb-3 font-semibold md:mb-4 text-primary">Zielgruppen</p>
+            <p className="mb-3 font-semibold md:mb-4 text-white/90">Zielgruppen</p>
             <h2 className="mb-5 text-5xl font-bold md:mb-6 md:text-7xl lg:text-8xl">
               Wen ich unterstütze
             </h2>
-            <p className="md:text-md">
+            <p className="md:text-md text-white/80">
               Vier Wege zu finanzieller Klarheit und Karriereerfolg
             </p>
           </div>

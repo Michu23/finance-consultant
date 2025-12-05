@@ -18,7 +18,7 @@ export function Faq4() {
   };
 
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-white">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
       <div className="container mx-auto max-w-lg">
         <motion.div
           className="rb-12 mb-12 text-center md:mb-18 lg:mb-20"
@@ -70,7 +70,7 @@ export function Faq4() {
               <motion.div key={index} variants={fadeInUp}>
                 <AccordionItem
                   value={`item-${index}`}
-                  className="border border-border-primary px-5 md:px-6"
+                  className="border-2 border-white/20 bg-white/5 backdrop-blur-sm px-5 md:px-6"
                 >
                   <AccordionTrigger
                     icon={
@@ -106,7 +106,7 @@ export function Faq4() {
             <Button
               title="Kontakt"
               variant="secondary"
-              className="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
+              className="bg-white text-primary hover:bg-white/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
             >
               Kontakt
             </Button>

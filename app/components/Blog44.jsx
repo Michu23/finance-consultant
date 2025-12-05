@@ -12,7 +12,7 @@ export function Blog44() {
   };
 
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-white">
       <div className="container mx-auto">
         <motion.div
           className="rb-12 mb-12 grid grid-cols-1 items-start justify-start gap-y-8 md:mb-18 md:grid-cols-[1fr_max-content] md:items-end md:justify-between md:gap-x-12 md:gap-y-4 lg:mb-20 lg:gap-x-20"
@@ -23,11 +23,11 @@ export function Blog44() {
           variants={fadeInUp}
         >
           <div className="w-full max-w-lg">
-            <p className="mb-3 font-semibold md:mb-4 text-white/90">Ressourcen</p>
+            <p className="mb-3 font-semibold md:mb-4 text-primary">Ressourcen</p>
             <h1 className="mb-3 text-5xl font-bold md:mb-4 md:text-7xl lg:text-8xl">
               Leitfäden und Artikel für Sie
             </h1>
-            <p className="md:text-md text-white/80">
+            <p className="md:text-md">
               Praktisches Wissen zu Finanzen und Karriere in Deutschland
             </p>
           </div>
@@ -35,7 +35,7 @@ export function Blog44() {
             <Button
               title="Alle ansehen"
               variant="secondary"
-              className="bg-white text-primary hover:bg-white/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
+              className="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105"
             >
               Alle ansehen
             </Button>
@@ -51,7 +51,7 @@ export function Blog44() {
           {["Finanzen", "Karriere", "Steuern"].map((category, index) => (
             <motion.div
               key={index}
-              className="flex size-full flex-col items-center justify-start border-2 border-white/20 bg-white/5 backdrop-blur-sm hover:border-white/40 transition-all duration-300"
+              className="flex size-full flex-col items-center justify-start border-2 border-border-primary hover:shadow-xl transition-all duration-300"
               variants={fadeInUp}
               whileHover={{ scale: 1.02, y: -5 }}
             >
@@ -64,10 +64,10 @@ export function Blog44() {
               </div>
               <div className="px-5 py-6 md:p-6">
                 <div className="rb-4 mb-4 flex w-full items-center justify-start">
-                  <p className="mr-4 bg-white/20 px-2 py-1 text-sm font-semibold text-white">
+                  <p className="mr-4 bg-primary/10 px-2 py-1 text-sm font-semibold text-primary">
                     {category}
                   </p>
-                  <p className="inline text-sm font-semibold text-white/80">
+                  <p className="inline text-sm font-semibold">
                     {6 + index * 2} Minuten Lesezeit
                   </p>
                 </div>
@@ -78,7 +78,7 @@ export function Blog44() {
                     {index === 2 && "Steuern als Berufseinsteiger optimieren"}
                   </h2>
                 </a>
-                <p className="text-white/80">
+                <p>
                   {index === 0 && "Wie Sie mit kleinen Beträgen langfristig Vermögen aufbauen und welche Anfängerfehler Sie vermeiden sollten."}
                   {index === 1 && "Konkrete Strategien und Formulierungen für erfolgreiche Verhandlungen mit Ihrem Arbeitgeber."}
                   {index === 2 && "Welche Ausgaben Sie absetzen können und wie Sie Ihre erste Steuererklärung richtig ausfüllen."}
@@ -88,7 +88,7 @@ export function Blog44() {
                   variant="link"
                   size="link"
                   iconRight={<RxChevronRight />}
-                  className="mt-6 flex items-center gap-x-1 text-white hover:translate-x-2 transition-all duration-300"
+                  className="mt-6 flex items-center gap-x-1 text-primary hover:translate-x-2 transition-all duration-300"
                 >
                   Lesen
                 </Button>

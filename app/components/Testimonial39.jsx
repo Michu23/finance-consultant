@@ -11,7 +11,7 @@ export function Testimonial39() {
   };
 
   return (
-    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-white">
+    <section id="relume" className="px-[5%] py-16 md:py-24 lg:py-28 bg-primary text-white">
       <div className="container mx-auto">
         <motion.div
           className="mb-12 md:mb-18 lg:mb-20"
@@ -49,17 +49,17 @@ export function Testimonial39() {
             />
           </motion.div>
           <motion.div
-            className="flex flex-col items-start justify-between border border-border-primary p-6 sm:col-span-2 md:p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2"
+            className="flex flex-col items-start justify-between border-2 border-white/20 bg-white/5 backdrop-blur-sm p-6 sm:col-span-2 md:p-8 hover:border-white/40 transition-all duration-300 hover:-translate-y-2"
             variants={fadeInUp}
           >
-            <div className="mb-5 flex md:mb-6 text-primary">
+            <div className="mb-5 flex md:mb-6 text-white">
               <BiSolidStar className="size-6" />
               <BiSolidStar className="size-6" />
               <BiSolidStar className="size-6" />
               <BiSolidStar className="size-6" />
               <BiSolidStar className="size-6" />
             </div>
-            <p className="md:text-md">
+            <p className="md:text-md text-white/90">
               "Endlich jemand, der mir zeigt, wie ich mein Gehalt verhandeln und
               gleichzeitig für die Rente sparen kann. Keine Verkaufstaktiken,
               nur ehrliche Antworten."
@@ -73,15 +73,15 @@ export function Testimonial39() {
                 />
               </div>
               <div>
-                <p className="font-semibold">Anna M.</p>
-                <p className="text-sm">Berufseinsteigerin, Berlin</p>
+                <p className="font-semibold text-white">Anna M.</p>
+                <p className="text-sm text-white/80">Berufseinsteigerin, Berlin</p>
               </div>
             </div>
           </motion.div>
           {[1, 2, 3, 4, 5].map((i) => (
             <motion.div
               key={i}
-              className="flex items-center justify-center border border-border-primary p-6 md:p-8 lg:p-6 hover:shadow-lg transition-shadow duration-300"
+              className="flex items-center justify-center border-2 border-white/20 bg-white/5 backdrop-blur-sm p-6 md:p-8 lg:p-6 hover:border-white/40 transition-all duration-300"
               variants={fadeInUp}
               whileHover={{ scale: 1.05 }}
             >

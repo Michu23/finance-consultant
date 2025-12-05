@@ -8,6 +8,7 @@ import { RxChevronDown } from "react-icons/rx";
 const useRelume = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [currentLanguage, setCurrentLanguage] = useState("de");
   const isMobile = useMediaQuery("(max-width: 991px)");
   const toggleMobileMenu = () => setIsMobileMenuOpen((prev) => !prev);
   const openOnMobileDropdownMenu = () => {
@@ -18,6 +19,9 @@ const useRelume = () => {
   };
   const closeOnDesktopDropdownMenu = () => {
     !isMobile && setIsDropdownOpen(false);
+  };
+  const toggleLanguage = () => {
+    setCurrentLanguage((prev) => (prev === "de" ? "en" : "de"));
   };
   const animateMobileMenu = isMobileMenuOpen ? "open" : "close";
   const animateMobileMenuButtonSpan = isMobileMenuOpen
@@ -34,6 +38,8 @@ const useRelume = () => {
     animateMobileMenuButtonSpan,
     animateDropdownMenu,
     animateDropdownMenuIcon,
+    currentLanguage,
+    toggleLanguage,
   };
 };
 
@@ -185,14 +191,31 @@ export function Navbar1() {
             </AnimatePresence>
           </div>
           <div className="mt-6 flex flex-col items-center gap-4 lg:ml-4 lg:mt-0 lg:flex-row">
-            <Button
-              title="Deutsch"
-              variant="secondary"
-              size="sm"
-              className="w-full border-2 border-primary text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-lg font-semibold transition-all duration-300"
+            <button
+              onClick={useActive.toggleLanguage}
+              className="w-full lg:w-auto flex items-center justify-center gap-2 border-2 border-primary px-4 py-2 rounded-lg transition-all duration-300 hover:bg-primary/5"
+              title="Switch Language"
             >
-              Deutsch
-            </Button>
+              <span
+                className={`transition-all duration-200 ${
+                  useActive.currentLanguage === "de"
+                    ? "text-primary font-bold scale-110"
+                    : "text-gray-400 font-normal"
+                }`}
+              >
+                DE
+              </span>
+              <span className="text-gray-300">|</span>
+              <span
+                className={`transition-all duration-200 ${
+                  useActive.currentLanguage === "en"
+                    ? "text-primary font-bold scale-110"
+                    : "text-gray-400 font-normal"
+                }`}
+              >
+                EN
+              </span>
+            </button>
             <Button
               title="Buchen"
               size="sm"
