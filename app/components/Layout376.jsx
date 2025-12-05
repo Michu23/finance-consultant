@@ -112,13 +112,19 @@ export function Layout376() {
                     variant="link"
                     size="link"
                     iconRight={<RxChevronRight />}
+                    className="text-white hover:translate-x-2 transition-all duration-300"
                   >
                     Mehr
                   </Button>
                 </div>
               </div>
-            </div>
-            <div className="flex flex-col border border-border-primary">
+            </motion.div>
+            <motion.div
+              className="flex flex-col border-2 border-white/20 bg-white/5 backdrop-blur-sm hover:border-white/40 transition-all duration-300"
+              variants={fadeInUp}
+              transition={{ duration: 0.5 }}
+              whileHover={{ scale: 1.02, y: -5 }}
+            >
               <div className="flex h-full flex-col justify-between p-6 md:p-8 lg:p-6">
                 <div>
                   <div className="mb-3 md:mb-4">
@@ -129,10 +135,10 @@ export function Layout376() {
                     />
                   </div>
                   <h3 className="mb-2 text-xl font-bold md:text-2xl">
-                    Schritt zwei
+                    Schritt drei
                   </h3>
                   <p>
-                    Analyse und Bestandsaufnahme Ihrer Finanzen und Karriere
+                    Individuelle Strategieentwicklung für Ihre Ziele
                   </p>
                 </div>
                 <div className="mt-5 flex items-center gap-4 md:mt-6">
@@ -141,27 +147,33 @@ export function Layout376() {
                     variant="link"
                     size="link"
                     iconRight={<RxChevronRight />}
+                    className="text-white hover:translate-x-2 transition-all duration-300"
                   >
                     Mehr
                   </Button>
                 </div>
               </div>
-            </div>
-            <div className="flex flex-col border border-border-primary">
+            </motion.div>
+            <motion.div
+              className="flex flex-col border-2 border-white/20 bg-white/5 backdrop-blur-sm hover:border-white/40 transition-all duration-300"
+              variants={fadeInUp}
+              transition={{ duration: 0.5 }}
+              whileHover={{ scale: 1.02, y: -5 }}
+            >
               <div className="flex h-full flex-col justify-between p-6 md:p-8 lg:p-6">
                 <div>
                   <div className="mb-3 md:mb-4">
                     <img
                       src="https://d22po4pjz3o32e.cloudfront.net/relume-icon.svg"
-                      alt="Relume logo 1"
+                      alt="Relume logo 3"
                       className="size-12"
                     />
                   </div>
                   <h3 className="mb-2 text-xl font-bold md:text-2xl">
-                    Schritt zwei
+                    Schritt vier
                   </h3>
                   <p>
-                    Analyse und Bestandsaufnahme Ihrer Finanzen und Karriere
+                    Umsetzung und laufende Begleitung
                   </p>
                 </div>
                 <div className="mt-5 flex items-center gap-4 md:mt-6">
@@ -170,27 +182,33 @@ export function Layout376() {
                     variant="link"
                     size="link"
                     iconRight={<RxChevronRight />}
+                    className="text-white hover:translate-x-2 transition-all duration-300"
                   >
                     Mehr
                   </Button>
                 </div>
               </div>
-            </div>
-            <div className="flex flex-col border border-border-primary">
+            </motion.div>
+            <motion.div
+              className="flex flex-col border-2 border-white/20 bg-white/5 backdrop-blur-sm hover:border-white/40 transition-all duration-300"
+              variants={fadeInUp}
+              transition={{ duration: 0.5 }}
+              whileHover={{ scale: 1.02, y: -5 }}
+            >
               <div className="flex h-full flex-col justify-between p-6 md:p-8 lg:p-6">
                 <div>
                   <div className="mb-3 md:mb-4">
                     <img
                       src="https://d22po4pjz3o32e.cloudfront.net/relume-icon.svg"
-                      alt="Relume logo 2"
+                      alt="Relume logo 4"
                       className="size-12"
                     />
                   </div>
                   <h3 className="mb-2 text-xl font-bold md:text-2xl">
-                    Schritt zwei
+                    Schritt fünf
                   </h3>
                   <p>
-                    Analyse und Bestandsaufnahme Ihrer Finanzen und Karriere
+                    Regelmäßige Überprüfung und Anpassung
                   </p>
                 </div>
                 <div className="mt-5 flex items-center gap-4 md:mt-6">
