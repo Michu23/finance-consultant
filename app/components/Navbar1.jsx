@@ -21,7 +21,12 @@ const useRelume = () => {
     !isMobile && setIsDropdownOpen(false);
   };
   const toggleLanguage = () => {
-    setCurrentLanguage((prev) => (prev === "de" ? "en" : "de"));
+    console.log("Toggle language called, current:", currentLanguage);
+    setCurrentLanguage((prev) => {
+      const newLang = prev === "de" ? "en" : "de";
+      console.log("New language:", newLang);
+      return newLang;
+    });
   };
   const animateMobileMenu = isMobileMenuOpen ? "open" : "close";
   const animateMobileMenuButtonSpan = isMobileMenuOpen
@@ -192,25 +197,29 @@ export function Navbar1() {
           </div>
           <div className="mt-6 flex flex-col items-center gap-4 lg:ml-4 lg:mt-0 lg:flex-row">
             <button
-              onClick={useActive.toggleLanguage}
-              className="w-full lg:w-auto flex items-center justify-center gap-2 border-2 border-primary px-4 py-2 rounded-lg transition-all duration-300 hover:bg-primary/5"
+              type="button"
+              onClick={() => {
+                console.log("Button clicked!");
+                useActive.toggleLanguage();
+              }}
+              className="w-full lg:w-auto flex items-center justify-center gap-2 border-2 border-primary px-4 py-2 rounded-lg transition-all duration-300 hover:bg-primary/5 cursor-pointer"
               title="Switch Language"
             >
               <span
-                className={`transition-all duration-200 ${
+                className={`transition-all duration-300 ${
                   useActive.currentLanguage === "de"
-                    ? "text-primary font-bold scale-110"
-                    : "text-gray-400 font-normal"
+                    ? "text-primary font-bold text-lg"
+                    : "text-gray-400 font-normal text-sm opacity-60"
                 }`}
               >
                 DE
               </span>
-              <span className="text-gray-300">|</span>
+              <span className="text-gray-300 mx-1">|</span>
               <span
-                className={`transition-all duration-200 ${
+                className={`transition-all duration-300 ${
                   useActive.currentLanguage === "en"
-                    ? "text-primary font-bold scale-110"
-                    : "text-gray-400 font-normal"
+                    ? "text-primary font-bold text-lg"
+                    : "text-gray-400 font-normal text-sm opacity-60"
                 }`}
               >
                 EN
